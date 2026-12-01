@@ -1,9 +1,9 @@
 # Awesome KrakenD
 
-Community projects built around the [KrakenD API Gateway](https://www.krakend.io): tools, middlewares, charts and learning material.
+Community projects built around the [KrakenD API Gateway](https://www.krakend.io) and the [Lura Project](https://luraproject.org/), the open source framework at the Linux Foundation that KrakenD is built on: tools, middlewares, charts and learning material.
 
 > [!IMPORTANT]
-> **These projects are community-maintained. They are not developed, maintained or supported by KrakenD**, and KrakenD Enterprise support does not cover them. Check each project's license, activity and compatibility with your KrakenD version before you depend on it, and send questions to its own issue tracker.
+> **These projects are community-maintained. They are not developed, maintained or supported by KrakenD or the Lura Project**, and KrakenD Enterprise support does not cover them. Check each project's license, activity and compatibility with your KrakenD or Lura version before you depend on it, and send questions to its own issue tracker.
 
 **Looking for KrakenD's own components?** JWT validation, CEL, Lua, AMQP, rate limiting, caching and the rest are part of KrakenD itself and documented at [krakend.io/docs](https://www.krakend.io/docs/). Their source lives in the [krakend](https://github.com/krakend) organization and in the [Lura Project](https://github.com/luraproject/lura) at the Linux Foundation.
 
@@ -37,10 +37,10 @@ These are Go libraries you compile into your own KrakenD or Lura build. KrakenD 
 
 ## Add your project
 
-Open a pull request that adds one row to the right section. To be listed, a project should:
+Open a pull request that adds one row to the right section. Projects for KrakenD and for Lura-based gateways are both welcome. To be listed, a project should:
 
 - be public, with a license
-- work with a currently supported KrakenD version, or say clearly which version it targets
+- work with a currently supported KrakenD or Lura version, or say clearly which version it targets
 - describe what it does in one line, without marketing language
 
 Entries that stop working or disappear are removed.
